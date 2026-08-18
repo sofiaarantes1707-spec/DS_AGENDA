@@ -1,0 +1,31 @@
+use AGENDA 
+go
+
+create table Pessoa (
+	Nome_Usuario varchar(10),
+	ID_Usuario int Primary Key Identity(1,1), 
+	Endereco varchar(20),
+	Cidade varchar(20),
+	Email varchar(20),
+	Data_Nascimento date,
+    Telefone varchar(20)
+);
+
+INSERT INTO Pessoa
+    (Nome_Usuario, Endereco, Cidade, Email, Data_Nascimento, Telefone)
+VALUES
+    ('Ana', 'Rua das Flores, 10', 'Sorocaba', 'ana@email.com', '2005-03-15', '15999990001'),
+    ('Bruno', 'Rua Central, 25', 'Sorocaba', 'bruno@email.com', '2004-07-22', '15999990002'),
+    ('Carlos', 'Av. Brasil, 100', 'Campinas', 'carlos@email.com', '2003-01-10', '19999990003'),
+    ('Daniela', 'Rua Azul, 45', 'São Paulo', 'daniela@email.com', '2006-11-05', '11999990004'),
+    ('Eduardo', 'Rua Verde, 80', 'Santos', 'eduardo@email.com', '2002-09-18', '13999990005'),
+    ('Fernanda', 'Av. Paulista, 50', 'São Paulo', 'fernanda@email.com', '2005-12-30', '11999990006'),
+    ('Gabriel', 'Rua do Sol, 15', 'Sorocaba', 'gabriel@email.com', '2004-05-14', '15999990007'),
+    ('Helena', 'Rua Nova, 60', 'Jundiaí', 'helena@email.com', '2006-08-27', '11999990008'),
+    ('Igor', 'Av. Brasil, 75', 'Campinas', 'igor@email.com', '2003-02-19', '19999990009'),
+    ('Juliana', 'Rua Bela, 20', 'Sorocaba', 'juliana@email.com', '2005-06-11', '15999990010'),
+    ('Lucas', 'Rua Norte, 35', 'Santos', 'lucas@email.com', '2004-10-03', '13999990011'),
+    ('Mariana', 'Av. Central, 90', 'São Paulo', 'mariana@email.com', '2006-04-25', '11999990012'),
+    ('Nicolas', 'Rua das Acacias, 12', 'Sorocaba', 'nicolas@email.com', '2003-12-08', '15999990013'),
+    ('Patricia', 'Rua Azul, 33', 'Jundiaí', 'patricia@email.com', '2005-09-16', '11999990014'),
+    ('Rafael', 'Av. Paulista, 70', 'Campinas', 'rafael@email.com', '2002-03-29', '19999990015');
